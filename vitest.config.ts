@@ -11,5 +11,6 @@ export default defineConfig({
   test: {
     environment: 'node',
     globals: true,
+    maxWorkers: Number(process.env.VITEST_MAX_WORKERS) || 2,
   },
 })
